@@ -40,4 +40,7 @@ O modo Wi-Fi é escolhido pela macro `MODO_WIFI_AP` no início do `src/main.cpp`
 
 ## Autores
 
-Pedro Albuquerque ([@NeptUser](https://github.com/NeptUser)) e Jessica, Potiguar Rocket Design
+| [<img src="https://github.com/NeptUser.png" width=100><br><sub>Pedro Albuquerque</sub>](https://github.com/NeptUser) | [<img src="https://github.com/jetskill.png" width=100><br><sub>Jessica</sub>](https://github.com/jetskill) |
+| :---: | :---: |
+
+Potiguar Rocket Design, Diretoria de Ensino
